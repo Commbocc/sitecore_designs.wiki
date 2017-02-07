@@ -1,4 +1,4 @@
-# Road & Lane Closure Map and Table Listing Process
+# Road & Lane Closure Map and Data Listing
 
 When the [Road & Lane Closure code](https://github.com/Commbocc/sitecore_designs/blob/gh-pages/maps/demos/road-lane.html) is initiated the [`hc-map` asset](https://github.com/Commbocc/sitecore_designs/blob/gh-pages/js/hc-map.coffee) runs the following generalized workflow to generate the final rendering of the map and table listing of that layer's data, of which a demo can be seen [here](http://commbocc.github.io/sitecore_designs/maps/demos/road-lane):
 
